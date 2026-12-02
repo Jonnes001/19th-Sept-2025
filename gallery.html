@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/gallery.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav-bar">
+        <a href="index.html" class="brand">Forever & Always</a>
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">Our Story</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="videos.html">Videos</a>
+          <a href="quotes.html">Love Quotes</a>
+          <a href="dreams.html">Dreams</a>
+          <a href="timeline.html">Timeline</a>
+          <a href="surprise.html">Surprise</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-hero reveal">
+        <h1>Our Gallery</h1>
+        <p>Every picture carries a heartbeat of our journey.</p>
+      </section>
+
+      <section class="filters reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="together">Together</button>
+        <button class="filter-btn" data-filter="selfies">Selfies</button>
+        <button class="filter-btn" data-filter="special">Special Days</button>
+      </section>
+
+      <section class="gallery-grid reveal" id="galleryGrid">
+        <figure class="gallery-item together"><img src="images/IMG_20251108_205002_354.jpg" alt="Together" /></figure>
+        <figure class="gallery-item selfies"><img src="images/IMG_20250915_191124_892.jpg" alt="Selfies" /></figure>
+        <figure class="gallery-item special"><img src="images/IMG_20251023_172145_284%20(1).jpg" alt="Special Day" /></figure>
+        <figure class="gallery-item together"><img src="images/IMG_20260220_151915_953.jpg" alt="Together" /></figure>
+        <figure class="gallery-item special"><img src="images/IMG_20260224_164719_984.jpg" alt="Special" /></figure>
+        <figure class="gallery-item selfies"><img src="images/IMG_20260224_164526_820.jpg" alt="Selfies" /></figure>
+      </section>
+    </main>
+
+    <div class="lightbox" id="lightbox">
+      <span class="close-lightbox">×</span>
+      <img src="" alt="Expanded view" id="lightboxImage" />
+    </div>
+
+    <footer class="site-footer">
+      <p>Made with ❤️</p>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">↑</button>
+    <script src="js/script.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/animations.js"></script>
+  </body>
+</html>
